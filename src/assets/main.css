@@ -1,0 +1,10 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #758fbd;
+  background: linear-gradient(0deg, rgba(117, 143, 189, 1) 0%, rgba(255, 158, 97, 1) 100%);
+}
